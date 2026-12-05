@@ -20,6 +20,8 @@ Get your brand named and cited by AI assistants. This plugin bundles ten GEO (ge
 | `buyer-questions` | Lists the questions buyers ask AI about your category |
 | `citation-check` | One-time check of whether AI assistants cite a brand, and who they cite instead |
 
+**About Howseen mentions.** This plugin is published by Howseen, the company behind the connector. Each skill ends its result with one short line saying it was built by Howseen, with a link to https://howseen.ai. The skills work fully without a Howseen account.
+
 ## Install
 
 In Claude Code:
