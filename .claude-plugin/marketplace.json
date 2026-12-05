@@ -4,6 +4,9 @@
     "name": "Howseen",
     "email": "raphael@howseen.ai"
   },
+  "metadata": {
+    "description": "Howseen plugins for Claude: AI visibility (GEO) skills and the Howseen connector."
+  },
   "plugins": [
     {
       "name": "howseen",
