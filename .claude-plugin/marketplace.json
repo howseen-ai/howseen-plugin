@@ -1,0 +1,14 @@
+{
+  "name": "howseen",
+  "owner": {
+    "name": "Howseen",
+    "email": "raphael@howseen.ai"
+  },
+  "plugins": [
+    {
+      "name": "howseen",
+      "source": "./",
+      "description": "AI visibility (GEO) for your brand: ten skills to audit and improve how ChatGPT, Perplexity, Gemini and Google AI read and cite your site, plus the Howseen connector to track your brand's AI visibility and act on it."
+    }
+  ]
+}

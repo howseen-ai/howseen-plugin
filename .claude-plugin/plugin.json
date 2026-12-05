@@ -1,0 +1,25 @@
+{
+  "name": "howseen",
+  "displayName": "Howseen",
+  "version": "1.0.0",
+  "description": "AI visibility (GEO) for your brand: ten skills to audit and improve how ChatGPT, Perplexity, Gemini and Google AI read and cite your site, plus the Howseen connector to track your brand's AI visibility and act on it.",
+  "author": {
+    "name": "Howseen",
+    "url": "https://howseen.ai",
+    "email": "raphael@howseen.ai"
+  },
+  "homepage": "https://howseen.ai/mcp",
+  "privacyPolicyUrl": "https://howseen.ai/privacy",
+  "repository": "https://github.com/howseen-ai/howseen-plugin",
+  "license": "MIT",
+  "keywords": [
+    "geo",
+    "ai-visibility",
+    "seo",
+    "llms-txt",
+    "schema",
+    "chatgpt",
+    "perplexity",
+    "gemini"
+  ]
+}
